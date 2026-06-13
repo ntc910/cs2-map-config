@@ -1,0 +1,75 @@
+{
+  "build": 1,
+  "lng": 105.83,
+  "lat": 21.075,
+  "zoom": 12.347024120554401,
+  "size": 135,
+  "resolution": 4096,
+  "worldPartition": false,
+  "wpCells": 1,
+  "angle": 10,
+  "baseLevel": -198,
+  "adjToMin": true,
+  "vertScale": 0.02,
+  "fixedRatio": true,
+  "type": "manual",
+  "depth": 200,
+  "waterside": 0,
+  "streamDepth": 50,
+  "streamWidth": 15,
+  "littoral": 500,
+  "riparian": 50,
+  "littArray": [
+    0.046258544921875,
+    0.146258544921875,
+    0.2938775925409226,
+    0.45578235444568455,
+    0.5795918782552083,
+    0.6986394973028274,
+    0.8034014020647321,
+    0.8891156877790178,
+    0.946258544921875
+  ],
+  "actualSeafloor": true,
+  "smoothing": 100,
+  "smoothRadius": 100,
+  "smthThres": 0,
+  "smthFade": 0,
+  "sharpen": 0,
+  "sharpenRadius": 1,
+  "shrpThres": 0,
+  "shrpFade": 0,
+  "style": "mapbox://styles/mapbox/outdoors-v12?optimize=true",
+  "gridInfo": "cs2",
+  "elevationScale": 800,
+  "interpolation": "bilinear",
+  "noise": 0,
+  "noiseThres": 0,
+  "displayEffectArea": false,
+  "applyEffectAmount": false,
+  "normalizePreview": true,
+  "originalPreview": false,
+  "useMapbox": false,
+  "depthPoints": [
+    {
+      "x": 0,
+      "y": 0,
+      "depth": 0
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "depth": 0
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "depth": 0
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "depth": 0
+    }
+  ]
+}
